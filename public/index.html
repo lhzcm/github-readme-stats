@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GitHub Readme Stats - Get dynamically generated GitHub stats on your READMEs!">
+    <title>GitHub Readme Stats API</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .logo {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+        }
+        
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .tagline {
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+        
+        .warning {
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 30px 0;
+            color: #856404;
+        }
+        
+        .warning strong {
+            display: block;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        
+        .api-section {
+            margin: 30px 0;
+        }
+        
+        .api-section h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+        
+        .endpoint {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        
+        .endpoint code {
+            background: #e9ecef;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #d63384;
+        }
+        
+        .links {
+            margin-top: 30px;
+            text-align: center;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            margin: 10px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background 0.3s;
+        }
+        
+        .btn:hover {
+            background: #5568d3;
+        }
+        
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #666;
+            font-size: 0.9em;
+        }
+    </style>
+    
+    <!-- Vercel Web Analytics -->
+    <script>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <svg class="logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="45" fill="#667eea"/>
+                <text x="50" y="65" font-size="50" text-anchor="middle" fill="white" font-weight="bold">GH</text>
+            </svg>
+            <h1>GitHub Readme Stats</h1>
+            <p class="tagline">Get dynamically generated GitHub stats on your READMEs!</p>
+        </div>
+        
+        <div class="warning">
+            <strong>⚠️ Notice</strong>
+            This repository is no longer maintained. Please use the successor project 
+            <a href="https://github.com/stats-organization/github-stats-extended" target="_blank">GitHub Stats Extended</a> 
+            instead! GitHub Stats Extended is an actively maintained fork with additional features and improved stability.
+        </div>
+        
+        <div class="api-section">
+            <h2>📊 Available API Endpoints</h2>
+            
+            <div class="endpoint">
+                <strong>Stats Card:</strong><br>
+                <code>/api?username=YOUR_USERNAME</code>
+            </div>
+            
+            <div class="endpoint">
+                <strong>Top Languages Card:</strong><br>
+                <code>/api/top-langs?username=YOUR_USERNAME</code>
+            </div>
+            
+            <div class="endpoint">
+                <strong>Repo Pin Card:</strong><br>
+                <code>/api/pin?username=YOUR_USERNAME&repo=REPO_NAME</code>
+            </div>
+            
+            <div class="endpoint">
+                <strong>Gist Card:</strong><br>
+                <code>/api/gist?id=GIST_ID</code>
+            </div>
+            
+            <div class="endpoint">
+                <strong>WakaTime Stats:</strong><br>
+                <code>/api/wakatime?username=YOUR_USERNAME</code>
+            </div>
+        </div>
+        
+        <div class="links">
+            <a href="https://github.com/anuraghazra/github-readme-stats" class="btn" target="_blank">
+                📖 View Documentation
+            </a>
+            <a href="https://github.com/stats-organization/github-stats-extended" class="btn" target="_blank">
+                🚀 Use Extended Version
+            </a>
+        </div>
+        
+        <div class="footer">
+            <p>Powered by Vercel | <a href="https://github.com/anuraghazra/github-readme-stats">GitHub Repository</a></p>
+        </div>
+    </div>
+</body>
+</html>
